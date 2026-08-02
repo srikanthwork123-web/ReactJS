@@ -2391,3 +2391,231 @@ Thunks
 -Redux-Thunk allows you to dispatch special functions, called thunks.
 -a thunk is a function that (optionally) takes some parameters and returns another function. 
  The inner function takes a dispatch function and a getState function -- both of which will be supplied by the Redux-Thunk middleware.
+
+
+npm Create-react-app application_name
+npm create vite@latest application_name -- --template react
+
+
+Typescript: 
+
+javascript:
+let name="koteswar"
+name ="srikanth"
+name=45
+name=true
+
+typescript:
+let name:string="koteswar";
+let age:number=25;
+
+React File Extensions
+Extension	Description
+.js	        JavaScript
+.jsx	    JavaScript with JSX
+.ts	        TypeScript
+.tsx	    TypeScript with JSX
+
+Objects JavaScript: 
+
+const employee = {
+name: "John",
+salary: 50000
+};
+
+TypeScript:
+
+const employee: {
+name: string;
+salary: number;
+} = {
+name: "John",
+salary: 50000
+};
+
+Compilation Process:
+
+TypeScript Code (.tsx)
+
+        |
+
+TypeScript Compiler (tsc)
+
+        |
+
+JavaScript (.js)
+
+        |
+     Browser
+
+Browsers execute JavaScript, not TypeScript.
+
+When to Use JavaScript?
+
+Small projects
+Learning React
+Quick prototypes
+
+When to Use TypeScript?
+
+Enterprise applications
+Banking applications
+Healthcare systems
+E-commerce platforms
+Large React applications
+Team-based development
+
+Advantages of TypeScript:
+
+Detects errors during development.
+Better IntelliSense and auto-completion.
+Safer refactoring.
+Easier to maintain large applications.
+Better team collaboration.
+Excellent support for React and enterprise projects.
+
+Install typescript:
+npm install typescript -g
+tsc filename (tsc index.ts to execute)
+
+
+// void
+ 
+// void type , a function that is not returning anything is called void type
+
+ function userName():string{
+     return "koteswar"
+ }
+ function userName():number{
+     let age:number=25;
+     return age
+ }
+ function userName():void{
+     let name: string="koteswar";
+ }
+ function addNumbers(a:number, b:number):void{
+        let c:number=a+b;
+ }
+
+// Null
+let a:null //( null is used to explicityly assign as empty value to a variable)
+a:null
+a = "apple"; //compile error
+a = 55       //compile error
+ 
+// Undefined
+// undefined type will accept only undefined as value not (string, number or boolean)
+let stadium:undefined;
+
+// Never
+ 
+// Never is used when a function never completes or never returns a value.
+ 
+function failedToConnect():never{
+        throw new Error("Connection failed")
+}
+ 
+const DBConnection =()=>{
+        try {
+                console.log("Db connected")
+        } catch (error) {
+                failedToConnect()
+        }
+}
+
+//Class topics
+class Employee{
+    name: string;
+    age: number;
+    department: string;
+ 
+    constructor(name1:string, age1:number, department1:string){
+        this.name = name1;
+        this.age = age1;
+        this.department = department1
+    }
+    employeeDetails(){
+            console.log(`Employee name is ${this.name} from ${this.department} Department`)
+    }
+}
+ 
+const employee = new Employee("Mahesh", 30, "Testing")
+employee.employeeDetails()
+ 
+const anotherEmp = new Employee("Suresh", 32, "Accounts")
+anotherEmp.employeeDetails()
+ 
+//Interfaces topics
+ 
+interface Student{
+    name: string;
+    age: number;
+    height?: string
+}
+ 
+interface Player extends Student{
+        playerId: string
+}
+ 
+const captain:Player ={
+    name: "Suresh",
+    age: 15,
+    height : "160 cms",
+    playerId: "Amd1526"
+}
+ 
+console.log(`student name is ${captain.name} and ${captain.height} with id ${captain.playerId}`)
+ 
+ 
+ const student:Student = {
+     name: "Pratap",
+     age: 11,
+ 
+ }
+ 
+ const newStudent:Student ={
+     name: "Anil",
+     age: 12,
+     height: "150 cms"
+ }
+ 
+console.log(`student name is ${newStudent.name} and ${newStudent.height}`)
+ 
+// Type Aliases
+ 
+type dataSampleType = string | number
+ 
+interface Product{
+    name: dataSampleType;
+    desc: dataSampleType;
+    price: dataSampleType;
+    discount: dataSampleType | boolean ;
+ 
+}
+ 
+const sampleProduct:Product ={
+    name: "Mobile",
+    desc: "good mobile",
+    price: 15000, 
+    discount: false
+}
+ 
+console.log(sampleProduct.price)
+
+TypeScript Concepts Used
+JavaScript	       TypeScript
+useState(0)	       useState<number>(0)
+useState({})	   useState<Product>({...})
+Class State	       Component<object, StateType>
+Function Return	   (): void
+Object Interface	interface Product {}
+State Interface	   interface CounterState {}
+Type Casting	   as HTMLInputElement
+
+
+
+
+
+
+
+
