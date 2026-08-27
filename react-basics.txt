@@ -1,0 +1,239 @@
+Folder Structure of React Project
+=======================================
+React11am
+=================
+	node_modules
+		this folder contains all the core modules of node and react
+		when we are installing the 3rd party modules, they are saved in node_modules folder only
+	public
+		root of our project
+		when we are sending a request to our project, first request received by public/index.html
+		
+	src
+		this is our project root, that means all the project files which are creating should be saved in src folder only
+		each and every file should be saved in SRC folder only
+
+	package.json
+		this file maintains the dependencies of the project
+		all installed modules  information will saved in this file
+		
+How to run the react project
+===============================
+open your project in CMD, run the command: npm start
+
+
+After project runs successfully, In browser
+=============================================
+
+http://localhost:3000
+
+the default port number of node is 3000
+
+
+In src folder, we can find a js file called App.js
+
+App.js called as a Component
+
+What is a Component
+=====================
+
+A component is a reusable peice of code
+
+In react, we will create many js files, here each js file is called as component
+
+A component is nothing but a work/function/activity/task
+
+Employee
+	EditEmployee.js
+	DeleteEmployee.js
+	updateEmployee.js
+
+A component is JS file
+
+
+
+function App()
+{
+	return(
+		<div className="App">
+			<h1>Welcome to React</h1>
+		</div>
+	)
+}
+
+
+export default App
+
+
+By default, App.js is called as root component
+
+
+Creating a Component
+===========================
+
+- each and every component should be saved in SRC folder
+
+- every component name should starts with Captial Letter
+
+- every component extention is .js like: Welcome.js
+
+- every component should exported to reuse, generally export statement we can write at the bottom of the component
+
+
+There are two types of components
+	
+	1. Functional Component
+	
+	2. Class component
+	
+1. Functional Component
+==========================
+
+Functional components are created by using function keyword
+
+******** Evevry functional component should have return statement to return the JSX
+
+********* Name of the file and Component Name(function name) should be matched
+
+src/Welcome.js
+===============
+
+	const  Welcome = () =>
+	{
+		return(
+			<h1>Welcome to ReactJS</h1>
+		)
+	}
+
+	export default Welcome;
+
+
+After creating the component, we have to load it into the root component(App.js)
+
+
+import Welcome form "./Welcome";
+
+
+
+<Welcome />
+
+<Welcome></Welcome>
+
+2. Class Component
+====================
+
+** every class component needs to extended with Component class
+
+import {Component} from 'react';
+class NameCompoenet extends Component
+{
+	
+}
+export default NameCompoenet
+
+
+Evevry should have one mandatory method is called render()
+
+by using render() methods, we can display the JSX or output
+
+render() will have return statement to return the JSX
+
+
+
+JSX and JSX Expression 
+===========================
+
+JavaScript and XML is called as JSX
+
+JSX is nothing but html elements to display the output
+
+JSX is Strictly typed HTML
+<img />
+<input />
+
+JSX Comments are 
+{/*
+	
+*/}
+
+We can not display the objects in the JSX
+
+
+JSX Expression
+================
+
+jsx expression repregented with {}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

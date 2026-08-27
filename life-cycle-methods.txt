@@ -1,0 +1,125 @@
+
+Life Cycle Methods of a class Component
+=========================================
+
+All the life cycle methods are predefined by the react
+
+all life cycle methods will called automatically based on the situation, we no need to call them manually
+
+3 major pahses
+
+Mounting phase 
+===============
+Mounting is nothing but initial phase of the component execution
+When a component is inserted into a dom, then the mounting pahse mathods will call automatically
+
+1. constructor()
+====================
+This method is the best place to define the state object, If we declare any logic inside the constructor, 
+
+that logic is available for all the class method
+
+This method, will called only one time through out the life cycle
+
+this method is not the best  place to perform HTTP request or AJAX calls
+
+
+2. static getDerivedStateFromProps()
+=====================================
+	This method will called automatically, before the render method gets called
+	in this method, we can check state object, props object
+	if we want to modify state or props objects before rendering, we can use this method
+	
+	this method is not the best  place to perform HTTP request or AJAX calls
+	
+3. render()
+===========
+the only mandatory method in a class component is render() method
+
+By using render() method, we can display the output,
+
+if there is any change in the state object, the render method will re-render
+
+this method will called at the time of loading as well as if there is any change in the state object, this method will called automatically
+
+this method is not the best place to define the state object, state updation
+
+this method is not the best for component initialisations
+
+this method is not the best  place to perform HTTP request or AJAX calls
+
+4. componentDidMount()
+=======================
+
+
+this method will called only once through out life cycle of a component
+
+this method is  the best  place to perform HTTP request or AJAX calls
+
+this method is  the best  place to attache events to an element 
+
+if we want to execute one time logics after the dom has been compltely loaded.
+
+
+
+
+
+Updating Phase
+=============================
+
+when we are updating the state object, these life cycle methods will call automatically
+
+1. static getDerivedStateFromProps()
+2. redner()
+
+3. getSnapshotBeforeUpdate()
+============================
+This method will get a copy of the props and state before updating them
+(backup)
+
+we can not perform ajax calls here
+
+
+4. shouldComponentUpdate()
+=============================
+By using this method, we can check whether component should update or not
+
+if this method returns true, the components render() method will re-renders
+if this method returns false, this components render() method will NEVER re-render
+
+to stop un necesarry re-renders of a render method, we can return false in shouldComponentUpdate method
+
+
+
+
+5. componentDidUpdate
+======================
+this method also called only once in updating phase
+
+this method is the best place to perform ajax called in upaing phase
+
+
+
+
+
+UnMounting Phase
+====================
+
+componentWillUnmount()
+
+this method will called automatically when the component is removed/hidden from a DOM
+
+
+
+**************************************
+in mounting phase, if we want to execute some logic after dom has been compltely loaded, we will write those logics inside componentDidMount() method
+*********************************************************************************
+
+
+
+Error Handling Phase
+
+
+setInterval(()=>{}, 1000)
+
+setInterval(function(){}, 1000)

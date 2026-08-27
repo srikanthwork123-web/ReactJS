@@ -1,0 +1,99 @@
+Hooks In ReactJS
+========================
+
+A hook is a predefined funtions in React, every predefined hook starts with 'use'
+
+A hook is a an additional functionality
+
+By using hooks, we can add some additional functionality to the existing functionality
+
+Hooks => Additions to the existing functionality
+
+every hook has its own individual behaviour
+
+Hooks are always used with in the functional component only
+
+1. useState()
+2. useEffect()
+3. useReducer()
+4. useCallback()
+5. useMemo()
+6. useRef()
+7. useContext()
+
+useState()
+===========
+
+Can we use hooks in a class component?
+Ans: No
+
+
+useEffect()
+===========
+
+useEffect() = componentDidMount() + componentDidUpdate() + componentWillUnmount() ;
+
+Onload the component, if we want to execute some logic, we can write that logic inside useEffect()
+
+
+By using this hook, we can perform AJAX calls
+By using this hook, we can add events to an elements
+
+this hook will callled automatically, once the component has been completely loaded
+
+If there is any change in the state, this methods will called automatically
+
+if a component is hidden/removed from a dom, this method will called automatically
+
+
+useEffect() hook accepts two parameters
+
+1. callback function
+
+2. dependency array
+
+
+to use this hook, we have to import from react package
+
+import { useEffect } from 'react';
+
+
+inside a component
+
+ useEffect(()=>{
+
+        console.log("inside useEffect hook")
+
+},[])
+	
+
+because of empty dependency array, useEffect hook will called only one time at the time loading only(Mounting Phase)
+
+
+if we  pass dependency array[], this hook will called at the time of loadding and upadting also
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

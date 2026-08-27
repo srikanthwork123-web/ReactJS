@@ -1,0 +1,166 @@
+State in React
+======================
+
+A state is also a predefined object
+
+In React, A state object is used to save the components data/values
+
+What is a state?
+=================
+
+A state is nothing but, the place where we are saving the values / data
+
+we know that, inside a class, properties are used to store the values
+
+The state of the class depends upon properties
+
+the behaviour of class depends upon method
+
+this.state = {
+
+	firstname: "Ram",
+	counter: 20
+	
+};
+
+
+
+
+where can we create a state object,
+where can we initialize a state object,
+
+inside the contructor function
+
+   constructor()
+    {
+        super();
+        this.state = {
+            counter: 10,
+            username: "Rama"
+        };
+    }
+
+
+********************************************************************************************
+if there is any change in the state object, the render() method will re-render automatically
+********************************************************************************************
+
+
+How to can we update the state object in class component?
+
+by using this.setState() method
+         ===============
+
+
+
+this.state = {} => to create the state object
+
+this.setState() => to update the state object
+
+
+
+
+
+State handling in Class Component
+================================
+
+<button onclick="someAction()">Increment</button>
+
+
+<button onClick={this.incrementCounter}>Increment</button>
+
+=========================================================
+
+constructor()
+{
+	super()
+	this.state = {
+		counter: 0
+	}
+}
+
+update
+======================
+
+this.setState({
+	counter : 10
+})
+
+
+=======================================================================
+
+
+() => this.setState({
+	counter: this.state.counter + 1
+})
+
+incrementCounetr = () => this.setState({counter: this.state.counter + 1})
+
+=====================
+
+incrementCounetr = () =>{
+	this.setState({
+		counetr:  this.state.counetr + 1
+	})
+}
+
+
+
+===================================================================
+
+function welcome()
+{
+	
+}
+
+const welcome = function()
+{
+	
+}
+
+
+const welcome = () => {
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
